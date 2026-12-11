@@ -19,3 +19,7 @@ conda activate env_ds_ai_s3
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+---
+
+Built as part of the *Data Scientist with AI* course.
