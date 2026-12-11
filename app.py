@@ -35,7 +35,7 @@ from src.problem_type import (
 # -------------------------------------------------------------------------------
 # Page settings
 # -------------------------------------------------------------------------------
-st.set_page_config(page_title="Feature Importance Analyzer", layout="wide")
+st.set_page_config(page_icon="📊", page_title="Feature Importance Analyzer", layout="wide")
 
 st.title("📊 :blue[Feature Importance] :grey[Analyzer]")
 st.caption("Upload a CSV file to discover which features matter most.")
